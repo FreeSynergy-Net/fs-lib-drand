@@ -1,5 +1,5 @@
-# Open work – fs-lib-drand
+# Checklist: fs-lib-drand
 
-Open items for this repo. Done = tick the line in the same commit that does the work.
+- [x] 25.12. This repo is folded into `fs-module-lot`: every open card moved to `fs-module-lot/CHECKLIST.md` (user decision, lib folds). Nothing is left to do here; the repo waits for the archive step.
 
-- [ ] 21.12. CH-3: source object beacon from drand · fs-lib-drand: source object beacon (adapter around drand-verify): round from the close time, check against the pinned chain, port RoundFetch (security)
+Prepared with the help of an AI assistant (Claude).
